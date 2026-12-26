@@ -6,6 +6,6 @@ services:
     volumes:
       - data:/etc/x-ui
 volumes:
-  data:/root/cert
+  data:
     driver_opts:
       size: 1G
